@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة task_manager_cli للغة APL
 
 مكتبة task_manager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `task_manager`.
